@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Parque Omar",
+    "slug": "parque-omar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f5f5f4"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#65a30d"
+      },
+      "package": "com.parqueomar.app",
+      "versionCode": 1
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
