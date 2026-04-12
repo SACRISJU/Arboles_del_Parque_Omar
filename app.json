@@ -19,11 +19,13 @@
       "package": "com.parqueomar.app",
       "versionCode": 1
     },
-    "web": {
-      "bundler": "metro"
-    },
-    "plugins": [
+"plugins": [
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "39dcc5fe-7244-463f-817e-e027eb323708"
+      }
+    }
   }
 }
