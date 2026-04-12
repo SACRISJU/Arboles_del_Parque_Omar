@@ -121,6 +121,13 @@ export default function WheelMenu({ items, onSelect, goBack, title }) {
                   ) : null}
                 </View>
 
+                {/* Badge NEW */}
+                {item.isCustom && (
+                  <View style={styles.newBadge}>
+                    <Text style={styles.newBadgeText}>NEW</Text>
+                  </View>
+                )}
+
                 {/* Chevron */}
                 {item.children && (
                   <Text style={[styles.chevron, { color }]}>›</Text>
@@ -254,6 +261,20 @@ const styles = StyleSheet.create({
     fontStyle: 'italic',
     color: '#a8a29e',
     marginTop: 1,
+  },
+  newBadge: {
+    backgroundColor: '#ef4444',
+    borderRadius: 6,
+    paddingHorizontal: 5,
+    paddingVertical: 2,
+    marginRight: 4,
+    flexShrink: 0,
+  },
+  newBadgeText: {
+    color: 'white',
+    fontSize: 9,
+    fontWeight: '800',
+    letterSpacing: 0.5,
   },
   chevron: {
     fontSize: 28,

@@ -21,9 +21,16 @@ export default function SpeciesDetail({ species, goBack, groupColor }) {
           <BackArrowIcon size={22} color="white" />
         </TouchableOpacity>
 
-        {/* Type badge */}
-        <View style={styles.typeBadge}>
-          <Text style={styles.typeBadgeText} numberOfLines={2}>{species.type || ''}</Text>
+        {/* Badges row */}
+        <View style={styles.badgeRow}>
+          {species.isCustom && (
+            <View style={styles.newBadge}>
+              <Text style={styles.newBadgeText}>NEW</Text>
+            </View>
+          )}
+          <View style={styles.typeBadge}>
+            <Text style={styles.typeBadgeText} numberOfLines={2}>{species.type || ''}</Text>
+          </View>
         </View>
       </View>
 
@@ -90,6 +97,24 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255,255,255,0.2)',
     alignItems: 'center',
     justifyContent: 'center',
+  },
+  badgeRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+    flexWrap: 'wrap',
+  },
+  newBadge: {
+    backgroundColor: '#ef4444',
+    paddingHorizontal: 10,
+    paddingVertical: 5,
+    borderRadius: 20,
+  },
+  newBadgeText: {
+    color: 'white',
+    fontSize: 10,
+    fontWeight: '800',
+    letterSpacing: 1,
   },
   typeBadge: {
     alignSelf: 'flex-start',
